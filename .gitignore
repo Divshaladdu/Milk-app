@@ -1,34 +1,28 @@
-# Python
-.venv/
-venv/
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# Environment
-.env
-.env.*
-
-# Node / frontend
-node_modules/
-frontend/node_modules/
-frontend/dist/
-frontend/build/
-package-lock.json
-
-# IDE / editor
-.vscode/
-.DS_Store
-
-# Python packaging / logs
+# Logs
+logs
 *.log
-.coverage
-htmlcov/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
-# Local db or generated files
-*.sqlite3
-*.db
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+.env
+.venv
+
